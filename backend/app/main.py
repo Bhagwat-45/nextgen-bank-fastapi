@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from .core.config import settings
 from .api import main
 
+
 app = FastAPI(
     title=settings.PROJECT_NAME,
     description=settings.PROJECT_DESCRIPTION,
